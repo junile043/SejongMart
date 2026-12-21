@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;background:#f6f7f4;color:#1c2420}
+header{background:linear-gradient(135deg,#14532d,#1d7a4f);color:#fff;padding:22px 18px 16px}
+h1{margin:0;font-size:1.55rem;font-weight:800;letter-spacing:-.02em}
+.sub{margin:4px 0 0;opacity:.88;font-size:.92rem}
+.updated{margin:6px 0 12px;font-size:.82rem;opacity:.75}
+#search{width:100%;padding:13px 15px;border:0;border-radius:14px;font-size:1rem;font-family:inherit}
+nav{display:flex;gap:6px;padding:12px 14px 4px;position:sticky;top:0;background:#f6f7f4;z-index:5}
+nav button{flex:1;padding:11px 4px;border:1px solid #d8ded6;background:#fff;border-radius:12px;font-family:inherit;font-weight:700;font-size:.92rem;color:#44514a;cursor:pointer}
+nav button.active{background:#14532d;color:#fff;border-color:#14532d}
+#storeFilter{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 2px;scrollbar-width:none}
+#storeFilter::-webkit-scrollbar{display:none}
+#storeFilter button{flex:none;padding:7px 12px;border-radius:999px;border:1px solid #d8ded6;background:#fff;font-family:inherit;font-size:.85rem;font-weight:600;color:#44514a;cursor:pointer}
+#storeFilter button.active{background:#f59e0b;border-color:#f59e0b;color:#fff}
+main{padding:12px 14px 24px;max-width:760px;margin:0 auto}
+h2.cat{font-size:1.05rem;margin:20px 2px 8px}
+.card{background:#fff;border:1px solid #e3e8e0;border-radius:16px;padding:14px;margin-bottom:9px;display:flex;gap:12px;align-items:flex-start}
+.card .info{flex:1;min-width:0}
+.name{font-weight:700;font-size:1rem;line-height:1.35}
+.meta{color:#6b776e;font-size:.83rem;margin-top:3px;line-height:1.5}
+.price{text-align:right;flex:none}
+.price .now{font-weight:800;font-size:1.12rem;color:#14532d}
+.price .was{color:#9aa79d;text-decoration:line-through;font-size:.83rem}
+.badge{display:inline-block;background:#dc2626;color:#fff;font-size:.72rem;font-weight:800;border-radius:6px;padding:2px 6px;margin-left:5px;vertical-align:2px}
+.badge.low{background:#f59e0b}
+.store-tag{display:inline-block;background:#e8f3ec;color:#14532d;font-size:.75rem;font-weight:700;border-radius:6px;padding:2px 7px}
+.add{margin-top:8px;padding:8px 14px;border:0;border-radius:10px;background:#14532d;color:#fff;font-family:inherit;font-weight:700;font-size:.88rem;cursor:pointer}
+.add.in{background:#e8f3ec;color:#14532d}
+.empty{text-align:center;color:#6b776e;padding:36px 10px;line-height:1.6}
+.total-row{display:flex;justify-content:space-between;background:#fff;border:1px solid #e3e8e0;border-radius:14px;padding:13px 15px;margin-bottom:8px;font-weight:700}
+.total-row.best{border-color:#f59e0b;background:#fffbeb}
+.qty button{width:28px;height:28px;border:1px solid #d8ded6;background:#fff;border-radius:8px;font-size:1rem;cursor:pointer}
+footer{padding:0 18px 34px;text-align:center;color:#8a968c;font-size:.8rem;line-height:1.6}
+a.src{color:#1d7a4f;text-decoration:none;font-weight:600}

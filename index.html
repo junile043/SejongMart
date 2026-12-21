@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>해들마을 마트 최저가</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>해들마을 마트 최저가</h1>
+  <p class="sub">세종 대평동 인근 9개 마트 · 전단 행사 비교</p>
+  <p class="updated" id="updatedAt"></p>
+  <input id="search" type="search" placeholder="품목 검색 (예: 감귤, 삼겹살, 계란)">
+</header>
+<nav id="tabs">
+  <button data-tab="deals" class="active">행사 할인</button>
+  <button data-tab="all">카테고리별</button>
+  <button data-tab="basket">장바구니 <span id="basketCount"></span></button>
+  <button data-tab="stores">마트 정보</button>
+</nav>
+<div id="storeFilter"></div>
+<main id="content"><p class="empty">불러오는 중…</p></main>
+<footer>체인 가격은 전단 기준이라 지점마다 다를 수 있어요. 방문 전 매장에 확인하세요.</footer>
+<script src="app.js"></script>
+</body>
+</html>
