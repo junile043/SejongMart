@@ -46,8 +46,7 @@ function card(p, low, rank) {
     <div class="name">${rank ? `<span class="rank">${rank}</span>` : ""}${esc(p.name)}${low.has(keyOf(p)) ? '<span class="badge low">최저가</span>' : ""}${d ? `<span class="badge">-${d}%</span>` : ""}</div>
     <div class="meta"><span class="store-tag">${esc(storeName(p.storeId))}</span> ${esc(p.category)} · ${esc(p.period)}${p.condition ? " · " + esc(p.condition) : ""}
     ${p.sourceUrl ? ` · <a class="src" href="${esc(p.sourceUrl)}" target="_blank" rel="noopener">출처</a>` : ""}</div>
-    <button class="add ${inBasket ? "in" : ""}" data-add="${esc(keyOf(p))}">${inBasket ? "담김 ✓" : "장바구니 담기"}</button>
-  </div><div class="price">${p.originalPrice ? `<div class="was">${won(p.originalPrice)}</div>` : ""}<div class="now">${won(p.price)}</div></div></article>`;
+  </div><div class="price">${p.originalPrice ? `<div class="was">${won(p.originalPrice)}</div>` : ""}<div class="now">${won(p.price)}</div><button class="add ${inBasket ? "in" : ""}" data-add="${esc(keyOf(p))}">${inBasket ? "담김 ✓" : "+ 담기"}</button></div></article>`;
 }
 
 
