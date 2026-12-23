@@ -173,3 +173,5 @@ fetch("data.json?v=" + Date.now()).then((r) => r.json()).then((d) => {
     d.stores.map((s) => `<button data-store="${s.id}">${s.name}</button>`).join("");
   render();
 }).catch(() => { $("content").innerHTML = `<p class="empty">데이터를 불러오지 못했어요.</p>`; });
+
+document.getElementById("refreshBtn").addEventListener("click", () => location.reload());

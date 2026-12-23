@@ -62,3 +62,7 @@ nav{top:0;z-index:10}
 .meta{margin-top:4px}
 .add{margin-top:7px;padding:5px 12px;font-size:.8rem}
 .price .was{font-size:.78rem}
+
+.title-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#refreshBtn{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.25rem;line-height:1;color:var(--ink);cursor:pointer}
+#refreshBtn:active{transform:rotate(180deg)}
