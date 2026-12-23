@@ -2250,6 +2250,86 @@
       "price": 5988,
       "sourceUrl": "https://dealmoa.co/blog/weekend-2026-12-19",
       "storeId": "everyday"
+    },
+    {
+      "category": "정육",
+      "condition": "신세계포인트 적립 시·12/24부터",
+      "name": "호주산 냉장 블랙앵거스 윗등심살 100g",
+      "originalPrice": 5980,
+      "period": "12/24~12/25",
+      "price": 2990,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "정육",
+      "condition": "12/24부터",
+      "name": "겉바속촉 삼겹살 100g",
+      "originalPrice": null,
+      "period": "12/24~12/30",
+      "price": 1480,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "정육",
+      "condition": "신세계포인트 적립 시·12/24부터",
+      "name": "달링다운 와규 플래터 900g",
+      "originalPrice": null,
+      "period": "12/24~12/30",
+      "price": 99800,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "수산",
+      "condition": "12/24부터",
+      "name": "특선 홈파티 모둠회 780g 내외",
+      "originalPrice": 109800,
+      "period": "12/24~12/30",
+      "price": 89800,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "수산",
+      "condition": "신세계포인트 적립 시·12/24부터",
+      "name": "프리미엄 참다랑어 360g",
+      "originalPrice": 56800,
+      "period": "12/24~12/30",
+      "price": 45440,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "냉동·간편식",
+      "condition": "12/24부터",
+      "name": "점보BBQ폭립",
+      "originalPrice": 24980,
+      "period": "12/24~12/30",
+      "price": 17980,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "과자·간식",
+      "condition": "12/24부터",
+      "name": "딸기에 무너진 케이크",
+      "originalPrice": 27980,
+      "period": "12/24~12/30",
+      "price": 25980,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
+    },
+    {
+      "category": "생활용품",
+      "condition": "12/24부터",
+      "name": "레고 75461 대형 다스베이더 미니피겨",
+      "originalPrice": 159900,
+      "period": "12/24~12/30",
+      "price": 111930,
+      "sourceUrl": "https://www.newspim.com/news/view/20261223000129",
+      "storeId": "emart"
     }
   ],
   "stores": [
@@ -2299,7 +2379,7 @@
       "address": "세종 금송로 687",
       "id": "emart",
       "name": "이마트 세종점",
-      "note": "체인 전단 기준 · 지점별 상이 가능",
+      "note": "체인 전단 기준 · 지점별 상이 가능 · 12/24~12/30 창립 33주년 2차 할인",
       "phone": "044-902-1234"
     },
     {
