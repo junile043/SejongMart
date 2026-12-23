@@ -70,7 +70,7 @@ function render() {
   const list = filtered(), low = lowestKeys(data.products);
   if (tab === "hot") {
     const hot = hotDeals(list, low);
-    $("content").innerHTML = `<p class="hot-intro">랭킹 기준: 할인율×2 + 최저가 25점 + 생활 품목 10점 · 행사종료 상품 제외</p>` +
+    $("content").innerHTML = `<p class="hot-intro">랭킹 기준<br>할인율×2 + 최저가 25점 + 생활 품목 10점 · 행사종료 상품 제외</p>` +
       (hot.length ? hot.map((p, i) => card(p, low, i + 1)).join("") : `<p class="empty">지금 눈에 띄는 핫딜이 없어요.</p>`);
   } else if (tab === "deals") {
     const deals = storeSel === "all" ? interleave(list) : [...list].sort((a, b) => discount(b) - discount(a));
