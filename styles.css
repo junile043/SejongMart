@@ -66,3 +66,6 @@ nav{top:0;z-index:10}
 .title-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 #refreshBtn{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.25rem;line-height:1;color:var(--ink);cursor:pointer}
 #refreshBtn:active{transform:rotate(180deg)}
+
+.hot-intro{font-size:.8rem}
+.rank{display:inline-block;width:auto;height:auto;background:transparent;color:var(--red);font-size:.95rem;font-weight:800;margin-right:8px;vertical-align:0}
