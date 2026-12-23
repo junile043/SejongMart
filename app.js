@@ -44,9 +44,23 @@ const TAGS = [
   { tag: "채소", words: ["감자","양파","대파","마늘","배추","시금치"] },
   { tag: "유제품", words: ["우유","치즈","요거트"] },
 ];
+const SUBCAT = [
+  ["계란",["계란","대란","특란","왕란","구운란"]],["돼지고기",["삼겹살","목살","목심","한돈","돼지"]],
+  ["소고기",["한우","등심","불고기","소고기"]],["닭고기",["닭","치킨"]],
+  ["감귤류",["감귤","한라봉","레드향","귤"]],["사과·배",["사과","배"]],["딸기",["딸기"]],
+  ["바나나",["바나나"]],["포도",["포도","샤인머스켓"]],["우유",["우유"]],["치즈",["치즈"]],
+  ["라면",["라면"]],["만두",["만두"]],["쌀",["쌀"]],["김치",["김치"]],["두부",["두부"]],
+  ["생선",["고등어","굴비","조기","연어"]],["해산물",["새우","오징어","생굴","굴"]],
+  ["채소류",["감자","양파","대파","마늘","배추","시금치","무","당근"]],
+  ["과자",["과자","쿠키","초코"]],["음료",["주스","커피","콜라"]],["주류",["맥주","소주","와인"]],
+  ["생활용품",["화장지","물티슈","세제","샴푸"]],
+];
 function productTags(p) {
   const tags = new Set([p.category]);
   TAGS.forEach(({tag, words}) => { if (words.some((w) => p.name.includes(w))) tags.add(tag); });
+  const sub = SUBCAT.find(([, words]) => words.some((w) => p.name.includes(w)));
+  if (sub) tags.add(sub[0]);
+  if (tags.size < 2) tags.add(coreName(p.name));
   return tags;
 }
 function matchesQuery(p, q) {
@@ -63,7 +77,7 @@ function card(p, low, rank) {
   const d = discount(p), inBasket = basket[keyOf(p)];
   return `<article class="card"><div class="info">
     <div class="name">${rank ? `<span class="rank">${rank}</span>` : ""}${esc(p.name)}${low.has(keyOf(p)) ? '<span class="badge low">최저가</span>' : ""}${d ? `<span class="badge">-${d}%</span>` : ""}</div>
-    <div class="meta"><span class="store-tag">${esc(storeName(p.storeId))}</span> ${esc(p.category)} · ${esc(p.period)}${p.condition ? " · " + esc(p.condition) : ""}
+    <div class="meta"><span class="store-tag">${esc(storeName(p.storeId))}</span> ${esc([...productTags(p)].join(" · "))} · ${esc(p.period)}${p.condition ? " · " + esc(p.condition) : ""}
     ${p.sourceUrl ? ` · <a class="src" href="${esc(p.sourceUrl)}" target="_blank" rel="noopener">출처</a>` : ""}</div>
   </div><div class="price">${p.originalPrice ? `<div class="was">${won(p.originalPrice)}</div>` : ""}<div class="now">${won(p.price)}</div><button class="add ${inBasket ? "in" : ""}" data-add="${esc(keyOf(p))}">${inBasket ? "담김 ✓" : "+ 담기"}</button></div></article>`;
 }
@@ -136,7 +150,7 @@ function render() {
       <h2 class="cat">직접 입력한 가격 ${manual.length}건</h2>
       ${manual.length ? manual.map((p, i) => `<article class="card"><div class="info">
         <div class="name">${rank ? `<span class="rank">${rank}</span>` : ""}${esc(p.name)}</div>
-        <div class="meta"><span class="store-tag">${esc(storeName(p.storeId))}</span> ${esc(p.category)} · ${esc(p.period)}</div>
+        <div class="meta"><span class="store-tag">${esc(storeName(p.storeId))}</span> ${esc([...productTags(p)].join(" · "))} · ${esc(p.period)}</div>
         <button class="add" data-del-manual="${i}">삭제</button></div>
         <div class="price"><div class="now">${won(p.price)}</div></div></article>`).join("")
         + `<button class="add copy-btn" data-copy-manual="1">목록 복사해서 보내기</button>`
