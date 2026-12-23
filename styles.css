@@ -44,3 +44,12 @@ a.src{color:var(--green);text-decoration:none;font-weight:600}
 .manual-form input,.manual-form select{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:1rem;background:#fff;color:var(--ink)}
 .copy-btn{width:100%;padding:13px;margin:14px 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+nav button{font-size:clamp(.82rem,3.6vw,.95rem);padding-left:0;padding-right:0}
+.name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.92rem,4vw,1.06rem)}
+.meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.store-tag{white-space:nowrap}
+.price .now{white-space:nowrap;font-size:clamp(1.05rem,4.6vw,1.3rem)}
+.add{white-space:nowrap}
+h1{white-space:nowrap;font-size:clamp(1.5rem,6.5vw,1.9rem)}
+.sub,.updated{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
