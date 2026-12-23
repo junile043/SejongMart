@@ -168,7 +168,7 @@ $("search").addEventListener("input", (e) => { query = e.target.value.trim(); re
 fetch("data.json?v=" + Date.now()).then((r) => r.json()).then((d) => {
   data = d;
   data.products = d.products.concat(manual);
-  $("updatedAt").textContent = "전단 갱신일 " + d.updatedAt + " · 매일 아침 자동 갱신";
+  $("updatedAt").textContent = "전단 갱신일 " + d.updatedAt + " · 매일 오전 10시쯤 자동 갱신";
   $("storeFilter").innerHTML = `<button data-store="all" class="active">전체 마트</button>` +
     d.stores.map((s) => `<button data-store="${s.id}">${s.name}</button>`).join("");
   render();
