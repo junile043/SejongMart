@@ -35,26 +35,24 @@ function lowestKeys(products) {
 }
 
 
-const SYNONYMS = [
-  ["계란","대란","특란","왕란","구운란","신선식품"],
-  ["삼겹살","목살","목심","돼지고기","한돈","정육"],
-  ["소고기","한우","등심","불고기","정육"],
-  ["닭","치킨","닭고기","정육"],
-  ["감귤","귤","한라봉","레드향","과일"],
-  ["사과","배","과일"], ["딸기","과일"], ["바나나","과일"], ["포도","샤인머스켓","과일"],
-  ["우유","유제품"], ["치즈","유제품"], ["요거트","유제품"],
-  ["쌀","곡물"], ["라면","면"], ["만두","냉동"], ["김치","신선식품"],
-  ["두부","신선식품"], ["생선","고등어","굴비","조기","수산"], ["새우","오징어","수산"],
-  ["감자","양파","대파","마늘","채소"], ["배추","시금치","채소"],
-  ["화장지","물티슈","생활용품"], ["세제","생활용품"],
+const TAGS = [
+  { tag: "계란", words: ["계란","대란","특란","왕란","구운란"] },
+  { tag: "신선식품", words: ["계란","대란","특란","왕란","구운란","두부","김치"] },
+  { tag: "정육", words: ["삼겹살","목살","목심","한돈","한우","등심"] },
+  { tag: "과일", words: ["감귤","한라봉","레드향","사과","딸기","바나나","샤인머스켓"] },
+  { tag: "수산", words: ["고등어","굴비","조기","새우","오징어","생굴"] },
+  { tag: "채소", words: ["감자","양파","대파","마늘","배추","시금치"] },
+  { tag: "유제품", words: ["우유","치즈","요거트"] },
 ];
+function productTags(p) {
+  const tags = new Set([p.category]);
+  TAGS.forEach(({tag, words}) => { if (words.some((w) => p.name.includes(w))) tags.add(tag); });
+  return tags;
+}
 function matchesQuery(p, q) {
   if (!q) return true;
-  const hay = p.name + " " + p.category;
-  if (hay.includes(q)) return true;
-  return SYNONYMS.some((g) => g.includes(q) && g.some((w) => hay.includes(w)));
+  return p.name.includes(q) || productTags(p).has(q);
 }
-
 function filtered() {
   return data.products.filter((p) =>
     (storeSel === "all" || p.storeId === storeSel) &&
