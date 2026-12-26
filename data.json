@@ -6,38 +6,18 @@
    "category": "신선식품",
    "price": 5980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "신선특란 30구",
-   "category": "신선식품",
-   "price": 6980,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "신선왕란 30구",
-   "category": "신선식품",
-   "price": 7980,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "메론 1통",
+   "name": "딸기 500g",
    "category": "과일",
-   "price": 1980,
+   "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -46,18 +26,8 @@
    "category": "과일",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "청풍명월(25년) 20kg",
-   "category": "쌀·곡물",
-   "price": 59800,
-   "originalPrice": 69800,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -66,8 +36,8 @@
    "category": "수산",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -76,8 +46,8 @@
    "category": "과일",
    "price": 12800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -86,8 +56,28 @@
    "category": "과일",
    "price": 90000,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "오징어(小) 3마리",
+   "category": "수산",
+   "price": 9900,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "대파 1kg/1단",
+   "category": "채소",
+   "price": 1780,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -96,8 +86,8 @@
    "category": "과일",
    "price": 2980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -106,8 +96,8 @@
    "category": "과일",
    "price": 2980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -116,18 +106,18 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "고당도귤(2L) 5kg/1박스",
    "category": "과일",
-   "price": 13800,
+   "price": 12800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -136,8 +126,8 @@
    "category": "과일",
    "price": 17800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -146,8 +136,8 @@
    "category": "과일",
    "price": 19800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -156,8 +146,8 @@
    "category": "과일",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -166,8 +156,8 @@
    "category": "과일",
    "price": 14800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -176,8 +166,8 @@
    "category": "과일",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -186,8 +176,8 @@
    "category": "과일",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -196,8 +186,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -206,8 +196,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -216,8 +206,8 @@
    "category": "과일",
    "price": 15800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -226,8 +216,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -236,8 +226,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -246,8 +236,8 @@
    "category": "과일",
    "price": 2480,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -256,8 +246,8 @@
    "category": "과일",
    "price": 59800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -266,8 +256,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -276,8 +266,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -286,8 +276,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -296,8 +286,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -306,78 +296,8 @@
    "category": "채소",
    "price": 2980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "대파 1kg/1단",
-   "category": "채소",
-   "price": 2580,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "시금치 400g/1봉",
-   "category": "채소",
-   "price": 1980,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "남해초 1봉",
-   "category": "채소",
-   "price": 3580,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "청경채 400g/1봉",
-   "category": "채소",
-   "price": 1980,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "양상추 1통",
-   "category": "채소",
-   "price": 990,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "양배추 1통",
-   "category": "채소",
-   "price": 1980,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "알배기 3개/1봉",
-   "category": "채소",
-   "price": 2480,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -386,18 +306,68 @@
    "category": "채소",
    "price": 1280,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "제주무 1개",
+   "name": "시금치 400g/1봉",
    "category": "채소",
-   "price": 1480,
+   "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "남해초 1봉",
+   "category": "채소",
+   "price": 3580,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "청경채 400g/1봉",
+   "category": "채소",
+   "price": 1980,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "양상추 1통",
+   "category": "채소",
+   "price": 990,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "양배추 1통",
+   "category": "채소",
+   "price": 1980,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "알배기 3개/1봉",
+   "category": "채소",
+   "price": 2480,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -406,8 +376,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -416,8 +386,8 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -426,8 +396,18 @@
    "category": "채소",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "제주무 1개",
+   "category": "채소",
+   "price": 1480,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -436,8 +416,8 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -446,8 +426,8 @@
    "category": "채소",
    "price": 470,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -456,8 +436,8 @@
    "category": "채소",
    "price": 4580,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -466,8 +446,8 @@
    "category": "채소",
    "price": 16800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -476,8 +456,8 @@
    "category": "채소",
    "price": 19800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -486,8 +466,8 @@
    "category": "채소",
    "price": 24800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -496,8 +476,8 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -506,8 +486,8 @@
    "category": "채소",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -516,8 +496,8 @@
    "category": "채소",
    "price": 250,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -526,8 +506,8 @@
    "category": "채소",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -536,8 +516,8 @@
    "category": "채소",
    "price": 23800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -546,8 +526,8 @@
    "category": "정육",
    "price": 12500,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -556,8 +536,8 @@
    "category": "정육",
    "price": 12500,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -566,8 +546,8 @@
    "category": "정육",
    "price": 2150,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -576,8 +556,8 @@
    "category": "정육",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -586,8 +566,8 @@
    "category": "정육",
    "price": 10500,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -596,8 +576,8 @@
    "category": "수산",
    "price": 2980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -606,8 +586,8 @@
    "category": "수산",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -616,8 +596,8 @@
    "category": "수산",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -626,18 +606,18 @@
    "category": "수산",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "코다리(특) 4미",
+   "name": "코다리(中) 4미",
    "category": "수산",
-   "price": 13980,
+   "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -646,8 +626,8 @@
    "category": "수산",
    "price": 14800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -656,8 +636,8 @@
    "category": "수산",
    "price": 1180,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -666,18 +646,8 @@
    "category": "수산",
    "price": 1280,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "물미역 1팩",
-   "category": "수산",
-   "price": 990,
-   "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -686,8 +656,8 @@
    "category": "신선식품",
    "price": 2280,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -696,8 +666,8 @@
    "category": "신선식품",
    "price": 4980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -706,8 +676,8 @@
    "category": "신선식품",
    "price": 2780,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -716,8 +686,8 @@
    "category": "신선식품",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -726,8 +696,8 @@
    "category": "신선식품",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -736,8 +706,8 @@
    "category": "가공식품",
    "price": 1250,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -746,8 +716,8 @@
    "category": "유제품",
    "price": 4980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -756,8 +726,8 @@
    "category": "유제품",
    "price": 5280,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -766,8 +736,8 @@
    "category": "신선식품",
    "price": 8980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -776,8 +746,8 @@
    "category": "신선식품",
    "price": 9980,
    "originalPrice": 10980,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -786,8 +756,8 @@
    "category": "가공식품",
    "price": 1380,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -796,8 +766,8 @@
    "category": "가공식품",
    "price": 5980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -806,8 +776,8 @@
    "category": "신선식품",
    "price": 8980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -816,8 +786,8 @@
    "category": "음료·커피",
    "price": 850,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -826,8 +796,8 @@
    "category": "음료·커피",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -836,8 +806,8 @@
    "category": "음료·커피",
    "price": 7980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -846,8 +816,8 @@
    "category": "음료·커피",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -856,8 +826,8 @@
    "category": "음료·커피",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -866,8 +836,8 @@
    "category": "과자·간식",
    "price": 850,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -876,8 +846,8 @@
    "category": "과자·간식",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -886,8 +856,8 @@
    "category": "과자·간식",
    "price": 2480,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -896,8 +866,8 @@
    "category": "과자·간식",
    "price": 500,
    "originalPrice": 990,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -906,8 +876,8 @@
    "category": "과자·간식",
    "price": 8580,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -916,8 +886,8 @@
    "category": "가공식품",
    "price": 1680,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -926,8 +896,8 @@
    "category": "라면·면",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -936,8 +906,8 @@
    "category": "라면·면",
    "price": 2980,
    "originalPrice": 3480,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -946,8 +916,8 @@
    "category": "냉동·간편식",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -956,8 +926,8 @@
    "category": "냉동·간편식",
    "price": 6980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -966,8 +936,8 @@
    "category": "냉동·간편식",
    "price": 5980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -976,8 +946,8 @@
    "category": "냉동·간편식",
    "price": 5980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -986,8 +956,8 @@
    "category": "냉동·간편식",
    "price": 4980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -996,8 +966,8 @@
    "category": "냉동·간편식",
    "price": 4980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1006,8 +976,8 @@
    "category": "냉동·간편식",
    "price": 4980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1016,8 +986,8 @@
    "category": "과일",
    "price": 29800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1026,8 +996,8 @@
    "category": "과일",
    "price": 19800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1036,8 +1006,8 @@
    "category": "생활용품",
    "price": 1280,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1046,8 +1016,8 @@
    "category": "생활용품",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1056,8 +1026,8 @@
    "category": "생활용품",
    "price": 4980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1066,8 +1036,8 @@
    "category": "생활용품",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1076,8 +1046,8 @@
    "category": "생활용품",
    "price": 1980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1086,8 +1056,8 @@
    "category": "생활용품",
    "price": 5980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1096,8 +1066,8 @@
    "category": "생활용품",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1106,8 +1076,8 @@
    "category": "생활용품",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1116,8 +1086,8 @@
    "category": "생활용품",
    "price": 990,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1126,8 +1096,8 @@
    "category": "생활용품",
    "price": 3980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1136,8 +1106,8 @@
    "category": "생활용품",
    "price": 19800,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1146,8 +1116,8 @@
    "category": "생활용품",
    "price": 4480,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1156,8 +1126,8 @@
    "category": "주류",
    "price": 6600,
    "originalPrice": 8400,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1166,8 +1136,8 @@
    "category": "주류",
    "price": 2800,
    "originalPrice": 3000,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1176,8 +1146,8 @@
    "category": "주류",
    "price": 13980,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1186,8 +1156,8 @@
    "category": "주류",
    "price": 9900,
    "originalPrice": null,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1196,8 +1166,8 @@
    "category": "주류",
    "price": 7800,
    "originalPrice": 8800,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1206,8 +1176,8 @@
    "category": "주류",
    "price": 1300,
    "originalPrice": 1500,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1216,8 +1186,8 @@
    "category": "주류",
    "price": 10500,
    "originalPrice": 11700,
-   "condition": "메리 크리스마스 행사",
-   "period": "12/24~12/26",
+   "condition": "초특가 세일",
+   "period": "12/25~12/27",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -2202,7 +2172,7 @@
   },
   {
    "category": "정육",
-   "condition": "신세계포인트 적립 시",
+   "condition": "신세계포인트 적립 시 · 행사 종료 · 참고용",
    "name": "호주산 냉장 블랙앵거스 윗등심살 100g",
    "originalPrice": 5980,
    "period": "12/24~12/25",
@@ -2332,7 +2302,7 @@
   },
   {
    "category": "과자·간식",
-   "condition": "회원가",
+   "condition": "회원가 · 행사 종료 · 참고용",
    "name": "하리보 스위트 와플 모양 젤리 1050g",
    "originalPrice": null,
    "period": "~12/25",
@@ -2756,7 +2726,7 @@
    "category": "과일",
    "price": 19990,
    "originalPrice": 24790,
-   "condition": "회원가",
+   "condition": "회원가 · 행사 종료 · 참고용",
    "period": "~12/25",
    "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
   },
@@ -2789,6 +2759,76 @@
    "condition": "회원가",
    "period": "~12/27",
    "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오뚜기 참깨라면 4입",
+   "category": "라면·면",
+   "price": 3880,
+   "originalPrice": 4480,
+   "condition": "행사카드 결제 시",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오리온 초코파이 30입",
+   "category": "과자·간식",
+   "price": 8980,
+   "originalPrice": 9980,
+   "condition": "크리스마스 행사",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오뚜기 짜슐랭 멀티팩 5입",
+   "category": "라면·면",
+   "price": 3880,
+   "originalPrice": 4480,
+   "condition": "행사카드 결제 시",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "진라면 컵 65g×6",
+   "category": "라면·면",
+   "price": 4980,
+   "originalPrice": null,
+   "condition": "2개 구매 시 1,200원 추가할인",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "청정원 스파게티소스 600g",
+   "category": "가공식품",
+   "price": 5480,
+   "originalPrice": null,
+   "condition": "2개 구매 시 3,000원 추가할인",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "고메 불고기피자/콤비네이션 405g",
+   "category": "냉동·간편식",
+   "price": 6980,
+   "originalPrice": null,
+   "condition": "2개 구매 시 2,000원 추가할인",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "대림 스노우크랩킹 140g×2",
+   "category": "수산",
+   "price": 5980,
+   "originalPrice": null,
+   "condition": "2개 구매 시 2,000원 추가할인",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   }
  ],
  "stores": [
@@ -2796,14 +2836,14 @@
    "address": "세종 대평로 34 해들마을4단지 상가동",
    "id": "sejong-mart",
    "name": "세종마트 대평점",
-   "note": "08:00~23:00 연중무휴 · 온누리상품권·애플페이 사용 가능 · 메리 크리스마스 행사 12/24~12/26 · 행사 정보 https://p.ri1.kr/m/mEf",
+   "note": "08:00~23:00 연중무휴 · 온누리상품권·애플페이 사용 가능 · 초특가 세일 12/25~12/27 · 행사 정보 https://p.ri1.kr/m/mEf",
    "phone": "044-866-3060"
   },
   {
    "address": "세종 한누리대로 2200",
    "id": "home-boram",
    "name": "홈마트 보람점",
-   "note": "카카오 홈페이지 12/25 접속 실패(연결 끊김) · 최근 행사 12/19~12/20 종료(참고용 표시)",
+   "note": "카카오 홈페이지 12/26 확인 · 최신 행사 12/19~12/20 주말세일 종료(참고용 표시)",
    "phone": "044-865-7048"
   },
   {
@@ -2845,7 +2885,7 @@
    "address": "세종 절재로 154",
    "id": "homeplus",
    "name": "홈플러스 세종점",
-   "note": "대형마트 임시휴업 중(2026-11-27~) · 12/25 확인 재개일 미정",
+   "note": "대형마트 임시휴업 중(2026-11-27~) · 12/26 확인 재개일 미정",
    "phone": "044-715-8000"
   },
   {
@@ -2856,5 +2896,5 @@
    "phone": "1899-9900"
   }
  ],
- "updatedAt": "2026-12-25"
+ "updatedAt": "2026-12-26"
 }
