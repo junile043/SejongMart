@@ -6,58 +6,48 @@
    "category": "신선식품",
    "price": 5980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "딸기 500g",
+   "name": "딸기 1kg",
    "category": "과일",
-   "price": 9900,
+   "price": 5980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "샤인머스켓 2kg",
    "category": "과일",
-   "price": 9900,
+   "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "물미역 1팩",
-   "category": "수산",
-   "price": 990,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "찰토마토 5kg/1박스",
-   "category": "과일",
+   "category": "채소",
    "price": 12800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "문경사과(부사/특)[20박스 한정] 20kg/1박스",
+   "name": "문경사과(부사/특) 20kg/1박스",
    "category": "과일",
    "price": 90000,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "산지직송 · 20박스 한정",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -66,8 +56,8 @@
    "category": "수산",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -76,8 +66,18 @@
    "category": "채소",
    "price": 1780,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "떡국떡(국내산) 700g",
+   "category": "가공식품",
+   "price": 6000,
+   "originalPrice": null,
+   "condition": "초특가 세일",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -86,8 +86,8 @@
    "category": "과일",
    "price": 2980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -96,8 +96,8 @@
    "category": "과일",
    "price": 2980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -106,18 +106,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "고당도귤(2L) 5kg/1박스",
-   "category": "과일",
-   "price": 12800,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -126,8 +116,8 @@
    "category": "과일",
    "price": 17800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -136,8 +126,8 @@
    "category": "과일",
    "price": 19800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -146,8 +136,8 @@
    "category": "과일",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -156,8 +146,8 @@
    "category": "과일",
    "price": 14800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -166,28 +156,28 @@
    "category": "과일",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "찰토마토 1.2kg/1팩",
-   "category": "과일",
+   "category": "채소",
    "price": 3980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "시나노골드(특/2kg이상) 7개/1봉",
+   "name": "시나노골드 7개/1봉",
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -196,18 +186,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "제주골드키위 3kg이상",
-   "category": "과일",
-   "price": 15800,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -216,8 +196,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -226,8 +206,8 @@
    "category": "과일",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -236,8 +216,18 @@
    "category": "과일",
    "price": 2480,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "체리 500g",
+   "category": "과일",
+   "price": 9980,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -246,8 +236,8 @@
    "category": "과일",
    "price": 59800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -256,8 +246,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -266,28 +256,28 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "열무(나물거리) 400g/1봉",
+   "name": "열무 400g/1봉",
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "느타리버섯 1팩",
    "category": "채소",
-   "price": 990,
+   "price": 1280,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -296,38 +286,8 @@
    "category": "채소",
    "price": 2980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "제주브로콜리 1개",
-   "category": "채소",
-   "price": 1280,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "시금치 400g/1봉",
-   "category": "채소",
-   "price": 1980,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "남해초 1봉",
-   "category": "채소",
-   "price": 3580,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -336,8 +296,38 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "제주무 1개",
+   "category": "채소",
+   "price": 990,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "시금치 350g/1봉",
+   "category": "채소",
+   "price": 1980,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "남해초 1단",
+   "category": "채소",
+   "price": 2980,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -346,8 +336,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -356,8 +346,8 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -366,8 +356,8 @@
    "category": "채소",
    "price": 2480,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -376,8 +366,8 @@
    "category": "채소",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -386,8 +376,8 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -396,78 +386,8 @@
    "category": "채소",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "제주무 1개",
-   "category": "채소",
-   "price": 1480,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "홍청양고추 400g/1봉",
-   "category": "채소",
-   "price": 1980,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "통연근 100g 당",
-   "category": "채소",
-   "price": 470,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "우엉대 1.5kg",
-   "category": "채소",
-   "price": 4580,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "한입꿀고구마 10kg/1박스",
-   "category": "채소",
-   "price": 16800,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "단밤고구마 10kg/1박스",
-   "category": "채소",
-   "price": 19800,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "호박고구마(특/파지) 10kg/1박스",
-   "category": "채소",
-   "price": 24800,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -476,38 +396,68 @@
    "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "감자 2kg/1봉",
+   "name": "통연근 100g",
    "category": "채소",
-   "price": 3980,
+   "price": 470,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "제주흙당근 100g 당",
+   "name": "우엉대 1.5kg",
+   "category": "채소",
+   "price": 4580,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "감자(특) 2kg/1봉",
+   "category": "채소",
+   "price": 4780,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "단밤고구마 10kg/1박스",
+   "category": "채소",
+   "price": 19800,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "호박고구마(특/파지) 10kg/1박스",
+   "category": "채소",
+   "price": 24800,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "제주흙당근 100g",
    "category": "채소",
    "price": 250,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "해남배추(파랑끈) 3포기/1망",
-   "category": "채소",
-   "price": 6980,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -516,8 +466,8 @@
    "category": "채소",
    "price": 23800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -526,8 +476,8 @@
    "category": "정육",
    "price": 12500,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -536,8 +486,8 @@
    "category": "정육",
    "price": 12500,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -546,8 +496,8 @@
    "category": "정육",
    "price": 2150,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -556,8 +506,8 @@
    "category": "정육",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -566,8 +516,8 @@
    "category": "정육",
    "price": 10500,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -576,8 +526,8 @@
    "category": "수산",
    "price": 2980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -586,8 +536,8 @@
    "category": "수산",
    "price": 3980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -596,8 +546,8 @@
    "category": "수산",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -606,8 +556,8 @@
    "category": "수산",
    "price": 3980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -616,8 +566,8 @@
    "category": "수산",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -626,18 +576,28 @@
    "category": "수산",
    "price": 14800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "미역줄기/쌈다시마(염장) 300g 각",
+   "name": "미역줄기/쌈다시마(염장) 300g",
    "category": "수산",
    "price": 1180,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "각",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "물미역 1팩",
+   "category": "수산",
+   "price": 1280,
+   "originalPrice": null,
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -646,88 +606,88 @@
    "category": "수산",
    "price": 1280,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "CJ)행복한콩국산콩나물 340g",
-   "category": "신선식품",
+   "name": "CJ 행복한콩 국산콩나물 340g",
+   "category": "채소",
    "price": 2280,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "강릉초당두부(국산) 550g",
-   "category": "신선식품",
+   "category": "가공식품",
    "price": 4980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "강릉초당두부 550g",
-   "category": "신선식품",
+   "category": "가공식품",
    "price": 2780,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "초당콩나물 600g",
-   "category": "신선식품",
+   "category": "채소",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
    "name": "강릉초당연두부 400g",
-   "category": "신선식품",
+   "category": "가공식품",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "두솔)초밥나라 160g",
+   "name": "두솔 초밥나라 160g",
    "category": "가공식품",
    "price": 1250,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "매일)매일우유오리지널 900ml*2",
+   "name": "매일우유 오리지널 900ml×2",
    "category": "유제품",
    "price": 4980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "푸르밀)모짜렐라치즈 240g",
+   "name": "푸르밀 모짜렐라치즈 240g",
    "category": "유제품",
    "price": 5280,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -736,78 +696,58 @@
    "category": "신선식품",
    "price": 8980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "CJ)무항생제1등급대란 25구",
+   "name": "CJ 무항생제 1등급 대란 25구",
    "category": "신선식품",
    "price": 9980,
    "originalPrice": 10980,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "오뚜기)옛날사골곰탕 500g",
+   "name": "오뚜기 옛날사골곰탕 500g",
    "category": "가공식품",
    "price": 1380,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "송학)햇살떡국떡(국산) 1kg",
+   "name": "송학 햇살떡국떡(국산) 1kg",
    "category": "가공식품",
    "price": 5980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "맛있는웰빙구운란 20구",
-   "category": "신선식품",
-   "price": 8980,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "남양)악마의유혹(라떼/바닐라) 200ml",
-   "category": "음료·커피",
-   "price": 850,
-   "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "롯데)칸타타 뚱캔 4종 275ml 각",
+   "name": "롯데 칸타타 뚱캔 275ml",
    "category": "음료·커피",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "각",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "가야)종합음료세트 10입",
+   "name": "가야 종합음료세트 10입",
    "category": "음료·커피",
    "price": 7980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -816,8 +756,8 @@
    "category": "음료·커피",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -826,158 +766,158 @@
    "category": "음료·커피",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "달콤한녀석들)도나쓰(오리지날/흑임자) 1개당",
+   "name": "달콤한녀석들 도나쓰 1개",
    "category": "과자·간식",
    "price": 850,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "포테이토크리스프(오리지널/사워크림) 각",
+   "name": "포테이토크리스프",
    "category": "과자·간식",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "각",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "청우)초코파이찰떡 215g",
+   "name": "청우 초코파이찰떡 215g",
    "category": "과자·간식",
    "price": 2480,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "오리온)닥터유(에너지바/단백질바) 1개당",
-   "category": "과자·간식",
-   "price": 500,
-   "originalPrice": 990,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
-   "sourceUrl": "https://p.ri1.kr/m/mEf"
-  },
-  {
-   "storeId": "sejong-mart",
-   "name": "오리온)초코파이 대용량 30입",
+   "name": "오리온 초코파이 대용량 30입",
    "category": "과자·간식",
    "price": 8580,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "켈로그)콘푸로스트(오리지널/다크초코) 40g 각",
-   "category": "가공식품",
+   "name": "켈로그 콘푸로스트 40g",
+   "category": "과자·간식",
    "price": 1680,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "각",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "한성)우동(튀김/해물맛) 2인분 각",
+   "name": "한성 우동 2인분",
    "category": "라면·면",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "각",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "오뚜기)진라면멀티(순한맛/매운맛) 5입 각",
+   "name": "오뚜기 진라면멀티(순한맛) 5입",
    "category": "라면·면",
    "price": 2980,
    "originalPrice": 3480,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "해태)얇은피고향만두(고기/김치번들) 360g*2",
+   "name": "해태 얇은피 고향만두 360g×2",
    "category": "냉동·간편식",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "풀무원)얇피꽉찬만두(고기/김치) 320g*2",
+   "name": "풀무원 얇피꽉찬만두 320g×2",
    "category": "냉동·간편식",
    "price": 6980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "풀무원)납작지짐만두 350g*2",
+   "name": "풀무원 납작지짐만두 350g×2",
    "category": "냉동·간편식",
    "price": 5980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "대림)알찬동그랑땡 750g",
+   "name": "대림 알찬동그랑땡 750g",
    "category": "냉동·간편식",
    "price": 5980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "롯데)쉐푸드정통떡갈비 324g",
+   "name": "롯데 쉐푸드 정통떡갈비 324g",
    "category": "냉동·간편식",
    "price": 4980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "풀무원)비법기름볶음밥(계란/깍두기) 400g",
+   "name": "풀무원 비법기름볶음밥 400g",
    "category": "냉동·간편식",
    "price": 4980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "아워홈)편스토랑흑마늘너비아니 390g",
+   "name": "아워홈 편스토랑 흑마늘너비아니 390g",
    "category": "냉동·간편식",
    "price": 4980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
+   "sourceUrl": "https://p.ri1.kr/m/mEf"
+  },
+  {
+   "storeId": "sejong-mart",
+   "name": "오뚜기 콤비네이션/불고기피자 1판",
+   "category": "냉동·간편식",
+   "price": 3980,
+   "originalPrice": 4980,
+   "condition": "각",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -986,8 +926,8 @@
    "category": "과일",
    "price": 29800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "직원 문의",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -996,8 +936,8 @@
    "category": "과일",
    "price": 19800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "직원 문의",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1006,128 +946,128 @@
    "category": "생활용품",
    "price": 1280,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "LG)샤프란실내건조고농축리필 1.7L",
+   "name": "LG 샤프란 실내건조 고농축리필 1.7L",
    "category": "생활용품",
    "price": 3980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "테크(베구리필) 겸용 1.8L",
+   "name": "테크 겸용세제 리필 1.8L",
    "category": "생활용품",
    "price": 4980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "스파크리필(가루세제) 5.5kg",
+   "name": "스파크 리필 가루세제 5.5kg",
    "category": "생활용품",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "이라이프)고무장갑 중/대",
+   "name": "이라이프 고무장갑 중/대",
    "category": "생활용품",
    "price": 1980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "페브리즈(상쾌한향/꽃향) 370ml",
+   "name": "페브리즈 370ml",
    "category": "생활용품",
    "price": 5980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "코코토토물티슈 100매",
+   "name": "코코토토 물티슈 100매",
    "category": "생활용품",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "2080컴플리트액션치약 120g*3",
+   "name": "2080 컴플리트액션 치약 120g×3",
    "category": "생활용품",
    "price": 3980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "유즈웰)크린장갑 50매",
+   "name": "유즈웰 크린장갑 50매",
    "category": "생활용품",
    "price": 990,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "부자되는집)에어볼키친타월 130매(2+2롤)",
+   "name": "에어볼 키친타월 130매(2+2롤)",
    "category": "생활용품",
    "price": 3980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "모나리자)부자되는집빵빵한3겹 3겹30롤",
+   "name": "모나리자 부자되는집 3겹 30롤",
    "category": "생활용품",
    "price": 19800,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "하이썬)부탄가스 4개입",
+   "name": "하이썬 부탄가스 4개입",
    "category": "생활용품",
    "price": 4480,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "필라이트후레쉬캔 500ml*6",
+   "name": "필라이트 후레쉬캔 500ml×6",
    "category": "주류",
    "price": 6600,
    "originalPrice": 8400,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1136,58 +1076,58 @@
    "category": "주류",
    "price": 2800,
    "originalPrice": 3000,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "테라453ml 기획팩(라면증정) 453ml*8",
+   "name": "테라 453ml 기획팩 8캔",
    "category": "주류",
    "price": 13980,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "라면증정",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "테라485ml(초저가팩) 485ml*6",
+   "name": "테라 485ml 초저가팩 6캔",
    "category": "주류",
    "price": 9900,
    "originalPrice": null,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "롯데)클라우드오리지널 500ml*4",
+   "name": "롯데 클라우드 오리지널 500ml×4",
    "category": "주류",
    "price": 7800,
    "originalPrice": 8800,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "롯데)처음처럼새로 400ml",
+   "name": "처음처럼 새로 400ml",
    "category": "주류",
    "price": 1300,
    "originalPrice": 1500,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
    "storeId": "sejong-mart",
-   "name": "롯데)클라우드크러시캔 470ml*6",
+   "name": "롯데 클라우드 크러시캔 470ml×6",
    "category": "주류",
    "price": 10500,
    "originalPrice": 11700,
-   "condition": "초특가 세일 · 행사 종료 · 참고용",
-   "period": "12/25~12/27",
+   "condition": "연말맞이 행사",
+   "period": "12/29~12/30",
    "sourceUrl": "https://p.ri1.kr/m/mEf"
   },
   {
@@ -1571,184 +1511,614 @@
    "storeId": "home-boram"
   },
   {
+   "storeId": "hanaro-boram",
+   "name": "한우 암소 등심 100g",
    "category": "정육",
-   "condition": "",
-   "name": "허브 먹은 돼지 삼겹살 500g",
-   "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 9900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "price": 10450,
+   "originalPrice": 13980,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/27",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
-   "category": "신선식품",
-   "condition": "",
-   "name": "CJ 더 건강한 계란 25구",
+   "storeId": "hanaro-boram",
+   "name": "한돈 생목살 100g",
+   "category": "정육",
+   "price": 2200,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 10900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "이번주 끝장특가 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
+   "storeId": "hanaro-boram",
+   "name": "한돈 생삼겹살 100g",
+   "category": "정육",
+   "price": 2450,
+   "originalPrice": null,
+   "condition": "이번주 끝장특가 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "깐마늘(중) 1kg",
+   "category": "채소",
+   "price": 8980,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "양배추 1통",
+   "category": "채소",
+   "price": 2380,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "양파 1.3kg",
+   "category": "채소",
+   "price": 2780,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "팽이버섯 150g",
+   "category": "채소",
+   "price": 380,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "남해초 1봉",
+   "category": "채소",
+   "price": 2180,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "꿀호박고구마 800g",
+   "category": "채소",
+   "price": 2380,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "설향딸기 500g",
    "category": "과일",
-   "condition": "",
-   "name": "타이벡 감귤 2.5kg",
+   "price": 13900,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 9900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
+   "storeId": "hanaro-boram",
+   "name": "청송사과 4~6입",
    "category": "과일",
-   "condition": "",
-   "name": "산지애 청송사과 5.5입",
+   "price": 8400,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 8900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
+   "storeId": "hanaro-boram",
+   "name": "감귤 2kg",
    "category": "과일",
-   "condition": "",
-   "name": "제스프리 국산 골드키위 8.5입",
+   "price": 9400,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 9900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
-   "category": "채소",
-   "condition": "",
-   "name": "호박고구마 1.2kg",
+   "storeId": "hanaro-boram",
+   "name": "바나나 1송이",
+   "category": "과일",
+   "price": 2580,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 4980,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
-   "category": "채소",
-   "condition": "",
-   "name": "새송이버섯 600g",
-   "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 2980,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "채소",
-   "condition": "",
-   "name": "흙대파 600g",
-   "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 2480,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "채소",
-   "condition": "",
-   "name": "대추방울토마토 1.2kg",
-   "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 8900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "수산",
-   "condition": "",
-   "name": "손질 오징어 3마리",
-   "originalPrice": 12370,
-   "period": "12/23~12/29",
-   "price": 9900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "수산",
-   "condition": "",
-   "name": "이력제 생굴 400g",
-   "originalPrice": 9400,
-   "period": "12/23~12/29",
-   "price": 8900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "수산",
-   "condition": "",
-   "name": "껍질벗긴 흰다리 새우살 400g",
-   "originalPrice": 14900,
-   "period": "12/23~12/29",
-   "price": 8900,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "유제품",
-   "condition": "",
-   "name": "1974 소화가 잘되는 우유 900ml",
-   "originalPrice": 2580,
-   "period": "12/23~12/29",
-   "price": 2490,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "가공식품",
-   "condition": "",
-   "name": "우리쌀 떡국떡 1kg",
-   "originalPrice": 4980,
-   "period": "12/23~12/29",
-   "price": 3680,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "냉동·간편식",
-   "condition": "",
-   "name": "단팥피자·단팥야채호빵 8입",
-   "originalPrice": 10980,
-   "period": "12/23~12/29",
-   "price": 7980,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
-   "category": "냉동·간편식",
-   "condition": "",
-   "name": "하림 용가리+너겟 600g",
-   "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 7980,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
-  },
-  {
+   "storeId": "hanaro-boram",
+   "name": "감말랭이 300g",
    "category": "과자·간식",
-   "condition": "",
-   "name": "켈로그 오곡 첵스초코 1.04kg",
+   "price": 4190,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 9480,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
   },
   {
-   "category": "생활용품",
-   "condition": "",
-   "name": "잘풀리는집 화장지 30롤",
+   "storeId": "hanaro-boram",
+   "name": "한우암소 다짐육 100g",
+   "category": "정육",
+   "price": 4380,
    "originalPrice": null,
-   "period": "12/23~12/29",
-   "price": 17500,
-   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh",
-   "storeId": "gs-river"
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "한우암소 국거리 100g",
+   "category": "정육",
+   "price": 4380,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "대방어회 1팩",
+   "category": "수산",
+   "price": 29900,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "참돔회 1팩",
+   "category": "수산",
+   "price": 19900,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "숭어회 1팩",
+   "category": "수산",
+   "price": 19900,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "다시멸치 1.5kg",
+   "category": "수산",
+   "price": 12900,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "생참조기 5마리",
+   "category": "수산",
+   "price": 12900,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오메가3 오리훈제 슬라이스 400g",
+   "category": "정육",
+   "price": 8980,
+   "originalPrice": 9980,
+   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "농협 햅쌀 떡국떡 500g",
+   "category": "가공식품",
+   "price": 3580,
+   "originalPrice": 4580,
+   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "잘풀리는집 궁 프리미엄 휴지 30롤",
+   "category": "생활용품",
+   "price": 16500,
+   "originalPrice": null,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오뚜기 참깨라면 4입",
+   "category": "라면·면",
+   "price": 3880,
+   "originalPrice": 4480,
+   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오리온 초코파이 30입",
+   "category": "과자·간식",
+   "price": 8980,
+   "originalPrice": 9980,
+   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "오뚜기 짜슐랭 멀티팩 5입",
+   "category": "라면·면",
+   "price": 3880,
+   "originalPrice": 4480,
+   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "진라면 컵 65g×6",
+   "category": "라면·면",
+   "price": 4980,
+   "originalPrice": null,
+   "condition": "2개 구매 시 1,200원 추가할인 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "청정원 스파게티소스 600g",
+   "category": "가공식품",
+   "price": 5480,
+   "originalPrice": null,
+   "condition": "2개 구매 시 3,000원 추가할인 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "고메 불고기피자/콤비네이션 405g",
+   "category": "냉동·간편식",
+   "price": 6980,
+   "originalPrice": null,
+   "condition": "2개 구매 시 2,000원 추가할인 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "hanaro-boram",
+   "name": "대림 스노우크랩킹 140g×2",
+   "category": "수산",
+   "price": 5980,
+   "originalPrice": null,
+   "condition": "2개 구매 시 2,000원 추가할인 · 행사 종료 · 참고용",
+   "period": "12/24~12/26",
+   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "CJ 비비고 사골곰탕 500g",
+   "category": "가공식품",
+   "price": 1250,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "리얼 쫄깃한 떡국떡 500g",
+   "category": "가공식품",
+   "price": 3680,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "미역줄기·쇠미역·쌈다시마 600g",
+   "category": "수산",
+   "price": 3980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "보리먹인 삼겹살 500g",
+   "category": "정육",
+   "price": 9900,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "소불고기 450g",
+   "category": "정육",
+   "price": 9900,
+   "originalPrice": 13900,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "노르웨이 생연어 필렛 200g",
+   "category": "수산",
+   "price": 10900,
+   "originalPrice": 11900,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "제주무 1개",
+   "category": "채소",
+   "price": 1480,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "제스프리 골드키위 8.5입",
+   "category": "과일",
+   "price": 9900,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "생굴 250g",
+   "category": "수산",
+   "price": 5980,
+   "originalPrice": 7470,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "수향미 10kg",
+   "category": "쌀·곡물",
+   "price": 38900,
+   "originalPrice": 48900,
+   "condition": "1/1~1/3 한정",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "꿀/호박고구마 1.5kg",
+   "category": "채소",
+   "price": 6900,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "봉지줄단감 5입",
+   "category": "과일",
+   "price": 4980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "상주 곶감 16입",
+   "category": "과일",
+   "price": 12900,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "씻은당근 1kg",
+   "category": "채소",
+   "price": 4980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "CJ 비비고 왕교자 만두/김치 2입",
+   "category": "냉동·간편식",
+   "price": 8980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "감자 1kg",
+   "category": "채소",
+   "price": 4980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "제주 감귤 3kg",
+   "category": "과일",
+   "price": 12900,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "팽이버섯 1봉",
+   "category": "채소",
+   "price": 1480,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "Dole 바나나 1봉",
+   "category": "과일",
+   "price": 3480,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "양배추 1통",
+   "category": "채소",
+   "price": 1490,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "우월한우 국거리 250g",
+   "category": "정육",
+   "price": 11900,
+   "originalPrice": 14200,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "한돈 앞다리/갈비찜용 1kg",
+   "category": "정육",
+   "price": 17900,
+   "originalPrice": 19900,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "남해 시금치 250g",
+   "category": "채소",
+   "price": 2480,
+   "originalPrice": 3480,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "큰사과 7개",
+   "category": "과일",
+   "price": 9940,
+   "originalPrice": 14980,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "한돈 삼겹살 500g",
+   "category": "정육",
+   "price": 12900,
+   "originalPrice": 15400,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "매일 엔요 500ml",
+   "category": "유제품",
+   "price": 2780,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "펩시콜라 1.5L",
+   "category": "음료·커피",
+   "price": 1980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "리얼 몽글몽글 순두부",
+   "category": "가공식품",
+   "price": 790,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "리얼 비피더스 사과",
+   "category": "유제품",
+   "price": 1980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
+  },
+  {
+   "storeId": "gs-river",
+   "name": "크라운 인기스낵 1개",
+   "category": "과자·간식",
+   "price": 990,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/30~1/5",
+   "sourceUrl": "https://dealmoa.co/flyers/gs-fresh"
   },
   {
    "storeId": "nobrand",
@@ -2271,804 +2641,494 @@
    "sourceUrl": "https://www.shinsegaegroupnewsroom.com/e-mart-launches-massive-sale-to-mark-33rd-anniversary/"
   },
   {
-   "category": "과자·간식",
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "name": "샤토 푸제르 브리오슈 트리 260g",
-   "originalPrice": null,
-   "period": "~12/27",
-   "price": 6990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "가공식품",
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "name": "햇반 동지팥죽 420g×5",
-   "originalPrice": null,
-   "period": "~12/27",
-   "price": 7990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "라면·면",
-   "condition": "회원가",
-   "name": "농심 너구리 120g×20",
-   "originalPrice": null,
-   "period": "~12/30",
-   "price": 12490,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "과자·간식",
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "name": "하리보 스위트 와플 모양 젤리 1050g",
-   "originalPrice": null,
-   "period": "~12/25",
-   "price": 9990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
+   "storeId": "emart",
+   "name": "한우 등심 1/1+등급 100g",
    "category": "정육",
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "name": "스페인산 돈육 냉동 대패삼겹살 3kg",
-   "originalPrice": null,
-   "period": "~12/27",
-   "price": 20990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
+   "price": 6940,
+   "originalPrice": 13880,
+   "condition": "1/1~1/2 · 행사카드 전액 결제 시 반값",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
   },
   {
-   "category": "정육",
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "name": "하림 동물복지 닭 안심살 1.8kg",
-   "originalPrice": null,
-   "period": "~12/27",
-   "price": 14490,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
+   "storeId": "emart",
+   "name": "러시아산 대게 100g",
    "category": "수산",
-   "condition": "회원가",
-   "name": "생물 가리비 2kg (국산)",
-   "originalPrice": null,
-   "period": "~1/17",
-   "price": 8590,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "냉동·간편식",
-   "condition": "회원가",
-   "name": "BBQ 후라이드 치킨 1.2kg",
-   "originalPrice": null,
-   "period": "~1/17",
-   "price": 14990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "의류",
-   "condition": "회원가",
-   "name": "푸마 맥스트라이드 슬립텍 성인 운동화",
-   "originalPrice": null,
-   "period": "~1/3",
-   "price": 26970,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "생활용품",
-   "condition": "회원가",
-   "name": "오랄비 글라이드 치실 민트향 40m×8개",
-   "originalPrice": null,
-   "period": "~1/3",
-   "price": 11990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "생활용품",
-   "condition": "회원가",
-   "name": "리큐 세탁세제 드럼겸용 4.5L",
-   "originalPrice": null,
-   "period": "~1/17",
-   "price": 10990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "생활용품",
-   "condition": "회원가",
-   "name": "크리넥스 안심 키친타월 160매 12롤",
-   "originalPrice": null,
-   "period": "~1/17",
-   "price": 17390,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "category": "주류",
-   "condition": "회원가",
-   "name": "투핸즈 블루스카이 750ml",
-   "originalPrice": null,
-   "period": "~1/17",
-   "price": 29990,
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/21/costco-sale-2026-12-week4/",
-   "storeId": "costco"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "한우 암소 등심 100g",
-   "category": "정육",
-   "price": 10450,
-   "originalPrice": 13980,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/27",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "한돈 생목살 100g",
-   "category": "정육",
-   "price": 2200,
-   "originalPrice": null,
-   "condition": "이번주 끝장특가 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "한돈 생삼겹살 100g",
-   "category": "정육",
-   "price": 2450,
-   "originalPrice": null,
-   "condition": "이번주 끝장특가 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "깐마늘(중) 1kg",
-   "category": "채소",
-   "price": 8980,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "양배추 1통",
-   "category": "채소",
-   "price": 2380,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "양파 1.3kg",
-   "category": "채소",
-   "price": 2780,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "팽이버섯 150g",
-   "category": "채소",
-   "price": 380,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "남해초 1봉",
-   "category": "채소",
-   "price": 2180,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "꿀호박고구마 800g",
-   "category": "채소",
-   "price": 2380,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "설향딸기 500g",
-   "category": "과일",
-   "price": 13900,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "청송사과 4~6입",
-   "category": "과일",
-   "price": 8400,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "감귤 2kg",
-   "category": "과일",
-   "price": 9400,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "바나나 1송이",
-   "category": "과일",
-   "price": 2580,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "감말랭이 300g",
-   "category": "과자·간식",
-   "price": 4190,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "한우암소 다짐육 100g",
-   "category": "정육",
-   "price": 4380,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "한우암소 국거리 100g",
-   "category": "정육",
-   "price": 4380,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "대방어회 1팩",
-   "category": "수산",
-   "price": 29900,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "참돔회 1팩",
-   "category": "수산",
-   "price": 19900,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "숭어회 1팩",
-   "category": "수산",
-   "price": 19900,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "다시멸치 1.5kg",
-   "category": "수산",
-   "price": 12900,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "생참조기 5마리",
-   "category": "수산",
-   "price": 12900,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "오메가3 오리훈제 슬라이스 400g",
-   "category": "정육",
-   "price": 8980,
-   "originalPrice": 9980,
-   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "농협 햅쌀 떡국떡 500g",
-   "category": "가공식품",
-   "price": 3580,
-   "originalPrice": 4580,
-   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "잘풀리는집 궁 프리미엄 휴지 30롤",
-   "category": "생활용품",
-   "price": 16500,
-   "originalPrice": null,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "costco",
-   "name": "다이닝케이 김치 토마토 페스토 430g×2",
-   "category": "가공식품",
-   "price": 7990,
-   "originalPrice": 12990,
-   "condition": "회원가",
-   "period": "~1/17",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "컨디션 숙취해소 스틱 18g×20포",
-   "category": "음료·커피",
-   "price": 12990,
-   "originalPrice": 16990,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/27",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "트레비 탄산수 라임향 300ml×30팩",
-   "category": "음료·커피",
-   "price": 9790,
-   "originalPrice": 12990,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/27",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "풀무원 국물 떡볶이 1700g",
-   "category": "냉동·간편식",
-   "price": 8990,
-   "originalPrice": 11490,
-   "condition": "회원가",
-   "period": "~1/10",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "삼양 까르보불닭 봉지면 130g×16",
-   "category": "라면·면",
-   "price": 15990,
-   "originalPrice": 19990,
-   "condition": "회원가",
-   "period": "~12/30",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "딸기 프로마쥬 타르트",
-   "category": "과자·간식",
-   "price": 29990,
-   "originalPrice": 34990,
-   "condition": "회원가",
-   "period": "~12/31",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "커클랜드 쓰리베리 블렌드 1.81kg",
-   "category": "냉동·간편식",
-   "price": 13990,
-   "originalPrice": 15990,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/26",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "커클랜드 자숙새우 908g",
-   "category": "수산",
-   "price": 23990,
-   "originalPrice": 25990,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/27",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "불로초 밀감 2kg",
-   "category": "과일",
-   "price": 19990,
-   "originalPrice": 24790,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/25",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "후르츠거셔스 트로피칼 펀치 1000g",
-   "category": "과자·간식",
-   "price": 6990,
-   "originalPrice": 10990,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/27",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "한우물 새우볶음밥 300g×7팩",
-   "category": "냉동·간편식",
-   "price": 11390,
-   "originalPrice": 13390,
-   "condition": "회원가",
-   "period": "~1/3",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "costco",
-   "name": "팽성농협 아끼바레 현미 5kg",
-   "category": "쌀·곡물",
-   "price": 15990,
-   "originalPrice": 17990,
-   "condition": "회원가 · 행사 종료 · 참고용",
-   "period": "~12/27",
-   "sourceUrl": "https://saledoctor.co.kr/blog/2026/12/24/costco-weekend-sale-2026-12-week4/"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "오뚜기 참깨라면 4입",
-   "category": "라면·면",
-   "price": 3880,
-   "originalPrice": 4480,
-   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "오리온 초코파이 30입",
-   "category": "과자·간식",
-   "price": 8980,
-   "originalPrice": 9980,
-   "condition": "크리스마스 행사 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "오뚜기 짜슐랭 멀티팩 5입",
-   "category": "라면·면",
-   "price": 3880,
-   "originalPrice": 4480,
-   "condition": "행사카드 결제 시 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "hanaro-boram",
-   "name": "진라면 컵 65g×6",
-   "category": "라면·면",
    "price": 4980,
-   "originalPrice": null,
-   "condition": "2개 구매 시 1,200원 추가할인 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+   "originalPrice": 9960,
+   "condition": "1/1~1/2 · 행사카드 전액 결제 시 반값",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
   },
   {
-   "storeId": "hanaro-boram",
-   "name": "청정원 스파게티소스 600g",
-   "category": "가공식품",
-   "price": 5480,
-   "originalPrice": null,
-   "condition": "2개 구매 시 3,000원 추가할인 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+   "storeId": "emart",
+   "name": "파머스픽 당도선별 감귤 3kg",
+   "category": "과일",
+   "price": 8980,
+   "originalPrice": 15980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
   },
   {
-   "storeId": "hanaro-boram",
-   "name": "고메 불고기피자/콤비네이션 405g",
+   "storeId": "emart",
+   "name": "반값 호주산 찜갈비 100g",
+   "category": "정육",
+   "price": 2390,
+   "originalPrice": 4780,
+   "condition": "행사카드 전액 결제 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "9kg 이상 황제방어회 240g",
+   "category": "수산",
+   "price": 19990,
+   "originalPrice": 39980,
+   "condition": "행사카드 전액 결제 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "칠레산 체리 500g",
+   "category": "과일",
+   "price": 8980,
+   "originalPrice": 14980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "한가득 담은 사과 3kg",
+   "category": "과일",
+   "price": 9980,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "의성진쌀 10kg",
+   "category": "쌀·곡물",
+   "price": 25980,
+   "originalPrice": 38980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "이판란 60구",
+   "category": "신선식품",
+   "price": 9480,
+   "originalPrice": 14980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "제스프리 썬 골드키위 1팩",
+   "category": "과일",
+   "price": 9980,
+   "originalPrice": 16980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "복 많이 민물장어 700g",
+   "category": "수산",
+   "price": 24900,
+   "originalPrice": 49800,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "남해안 새꼬막 1kg",
+   "category": "수산",
+   "price": 5990,
+   "originalPrice": 11980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "다향 훈제오리 600g",
+   "category": "정육",
+   "price": 8990,
+   "originalPrice": 17980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "서울우유 2.3L",
+   "category": "유제품",
+   "price": 5680,
+   "originalPrice": null,
+   "condition": "",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "CJ 한입교자 3종 각",
    "category": "냉동·간편식",
+   "price": 3990,
+   "originalPrice": 7980,
+   "condition": "2개 이상 구매 시 개당",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "삼립호빵 정통단팥 380g 4입",
+   "category": "냉동·간편식",
+   "price": 3090,
+   "originalPrice": 6180,
+   "condition": "2개 이상 구매 시 개당 · ~1/6",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "피코크 볶음밥 8입 혼합 기획",
+   "category": "냉동·간편식",
+   "price": 13980,
+   "originalPrice": 22980,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "크라운 인기과자 15봉",
+   "category": "과자·간식",
+   "price": 9980,
+   "originalPrice": null,
+   "condition": "10+5 골라담기",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "카누 캡슐커피 기획 100입",
+   "category": "음료·커피",
+   "price": 39950,
+   "originalPrice": 79900,
+   "condition": "신세계포인트 적립 시",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "크리넥스 순수소프트 쿠션 화장지 30롤",
+   "category": "생활용품",
+   "price": 29900,
+   "originalPrice": 31900,
+   "condition": "1+1",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "캘리포니아 햇 호두 500g",
+   "category": "과자·간식",
+   "price": 11980,
+   "originalPrice": null,
+   "condition": "1+1 · 12/31~1/1",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
+  },
+  {
+   "storeId": "emart",
+   "name": "밤고구마/호박고구마 1.5kg 1박스",
+   "category": "채소",
    "price": 6980,
    "originalPrice": null,
-   "condition": "2개 구매 시 2,000원 추가할인 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
+   "condition": "2박스 9,900원",
+   "period": "12/31~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
   },
   {
-   "storeId": "hanaro-boram",
-   "name": "대림 스노우크랩킹 140g×2",
+   "storeId": "emart",
+   "name": "패밀리 초밥 30입",
    "category": "수산",
-   "price": 5980,
-   "originalPrice": null,
-   "condition": "2개 구매 시 2,000원 추가할인 · 행사 종료 · 참고용",
-   "period": "12/24~12/26",
-   "sourceUrl": "https://pf.kakao.com/_chQan/contents/posts/115725920?post_only=true"
-  },
-  {
-   "storeId": "emart",
-   "name": "한우 등심 1+등급 냉장 100g",
-   "category": "정육",
-   "price": 6570,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
+   "price": 19980,
+   "originalPrice": 29980,
+   "condition": "신세계포인트 적립 시 · 운영점포 한정",
    "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
   },
   {
    "storeId": "emart",
-   "name": "한우 등심 1등급 냉장 100g",
-   "category": "정육",
-   "price": 5970,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
+   "name": "다이슨 무선청소기 V8 싸이클론",
+   "category": "생활용품",
+   "price": 269000,
+   "originalPrice": 549000,
+   "condition": "행사카드 전액 결제 시",
    "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "sourceUrl": "https://saledoctor.co.kr/emart-flyer/"
   },
   {
-   "storeId": "emart",
-   "name": "자연주의 무항생제 삼겹살·목살 냉장 100g",
-   "category": "정육",
-   "price": 2184,
+   "storeId": "costco",
+   "name": "해찬들 태양초 고추장 1.8kg×2",
+   "category": "가공식품",
+   "price": 11490,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 32% 할인 · 역대 최저가",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "브랜드 돈 삼겹살·목살 냉장 100g",
-   "category": "정육",
-   "price": 1904,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "수입 냉동 삼겹살 100g",
-   "category": "정육",
-   "price": 980,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "생닭 1.05kg/팩",
-   "category": "정육",
-   "price": 5960,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "대게 러시아산 1마리",
-   "category": "수산",
-   "price": 39800,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "손질 민물장어 국산 1마리",
-   "category": "수산",
-   "price": 16900,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "손질 고등어 노르웨이산 1마리",
-   "category": "수산",
-   "price": 3990,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "전복 국산 100g",
-   "category": "수산",
-   "price": 2590,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "냉동 백새우살 베트남산 500g/팩",
-   "category": "수산",
-   "price": 11900,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "상하목장 유정란 15구",
-   "category": "신선식품",
+   "storeId": "costco",
+   "name": "샤토 푸제르 브리오슈 트리 260g",
+   "category": "과자·간식",
    "price": 6990,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 42% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "딸기 500g/팩",
-   "category": "과일",
-   "price": 9990,
+   "storeId": "costco",
+   "name": "햇반 쿡반 김치치즈 주먹밥 100g×12",
+   "category": "냉동·간편식",
+   "price": 10490,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 25% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "샤인머스캣 1.5kg/박스",
-   "category": "과일",
-   "price": 12900,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "제주 감귤 3kg/박스",
-   "category": "과일",
-   "price": 9990,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "황금향 1.5kg/박스",
-   "category": "과일",
-   "price": 14900,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "감자 100g",
-   "category": "채소",
-   "price": 290,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "양배추 1통",
-   "category": "채소",
-   "price": 1990,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "대파 1단",
-   "category": "채소",
-   "price": 2990,
-   "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
-  },
-  {
-   "storeId": "emart",
-   "name": "햇반 210g×8",
+   "storeId": "costco",
+   "name": "미정당 말랑쫄깃 떡국떡 1.9kg",
    "category": "가공식품",
-   "price": 7980,
+   "price": 5990,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 20% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "서울우유 900ml×2",
-   "category": "유제품",
-   "price": 5980,
+   "storeId": "costco",
+   "name": "비비고 수제만둣집 든든 한섬만두 1,408g",
+   "category": "냉동·간편식",
+   "price": 12490,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 17% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "매일우유 900ml×2",
-   "category": "유제품",
-   "price": 5780,
+   "storeId": "costco",
+   "name": "델리시 두바이 스타일 초콜릿 무스 76g×6",
+   "category": "과자·간식",
+   "price": 13990,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 30% 할인 · 역대 최저가",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "코카콜라·스프라이트·환타 1.5L",
+   "storeId": "costco",
+   "name": "대구농산 쌀가루 2.5kg",
+   "category": "가공식품",
+   "price": 4970,
+   "originalPrice": null,
+   "condition": "회원가 · 29% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "복음자리 딸기잼 1,050g",
+   "category": "가공식품",
+   "price": 8790,
+   "originalPrice": null,
+   "condition": "회원가 · 20% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "무항생제 오리슬라이스 불고기용 1.8kg",
+   "category": "정육",
+   "price": 17990,
+   "originalPrice": null,
+   "condition": "회원가 · 20% 할인 · 역대 최저가",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "호박 고구마 5kg",
+   "category": "채소",
+   "price": 17990,
+   "originalPrice": null,
+   "condition": "회원가 · 18% 할인",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "타이벡 밀감 2.5kg",
+   "category": "과일",
+   "price": 12990,
+   "originalPrice": null,
+   "condition": "회원가 · 16% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "신고 배 1봉(4~6입)",
+   "category": "과일",
+   "price": 11890,
+   "originalPrice": null,
+   "condition": "회원가 · 14% 할인 · 역대 최저가",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "스위스미스 밀크 초콜릿 코코아 28g×60",
    "category": "음료·커피",
-   "price": 1980,
+   "price": 10490,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 28% 할인 · 역대 최저가",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   },
   {
-   "storeId": "emart",
-   "name": "칠성사이다 1.5L",
-   "category": "음료·커피",
-   "price": 1680,
+   "storeId": "costco",
+   "name": "매일 엔요 요구르트 280ml×10",
+   "category": "유제품",
+   "price": 5990,
    "originalPrice": null,
-   "condition": "12/31부터 · 신세계포인트 적립 시",
-   "period": "12/31~1/3",
-   "sourceUrl": "https://blog.naver.com/namshrimp/224534001042"
+   "condition": "회원가 · 23% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "코카콜라 제로 300ml×24",
+   "category": "음료·커피",
+   "price": 18490,
+   "originalPrice": null,
+   "condition": "회원가 · 22% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "칠성사이다 190ml×30캔",
+   "category": "음료·커피",
+   "price": 10990,
+   "originalPrice": null,
+   "condition": "회원가 · 21% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "크리넥스 수프림 플러스 3겹 화장지 30롤",
+   "category": "생활용품",
+   "price": 23990,
+   "originalPrice": null,
+   "condition": "회원가 · 20% 할인",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "크리넥스 소프트터치 미용티슈 250매×8팩",
+   "category": "생활용품",
+   "price": 14790,
+   "originalPrice": null,
+   "condition": "회원가 · 20% 할인",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "크리넥스 마이비데 물티슈 60매×6팩",
+   "category": "생활용품",
+   "price": 10990,
+   "originalPrice": null,
+   "condition": "회원가 · 21% 할인",
+   "period": "~1/17",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "아비노 바디로션 1,000ml",
+   "category": "생활용품",
+   "price": 17990,
+   "originalPrice": null,
+   "condition": "회원가 · 22% 할인",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "게스 여아 내의 세트",
+   "category": "의류",
+   "price": 9990,
+   "originalPrice": null,
+   "condition": "회원가 · 33% 할인 · 역대 최저가",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "윤도자기 모락 찜기 5P",
+   "category": "생활용품",
+   "price": 29990,
+   "originalPrice": null,
+   "condition": "회원가 · 25% 할인 · 역대 최저가",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "브리타 에코 정수용기 3.6L",
+   "category": "생활용품",
+   "price": 37990,
+   "originalPrice": null,
+   "condition": "회원가 · 24% 할인",
+   "period": "~1/10",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "몬테스 ID 750ml",
+   "category": "주류",
+   "price": 29990,
+   "originalPrice": null,
+   "condition": "회원가 · 25% 할인",
+   "period": "~1/3",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
+  },
+  {
+   "storeId": "costco",
+   "name": "카스 캔맥주 472ml×20캔",
+   "category": "주류",
+   "price": 28340,
+   "originalPrice": null,
+   "condition": "회원가 · 6% 할인",
+   "period": "~1/17",
+   "sourceUrl": "https://saledoctor.co.kr/costco-sale/"
   }
  ],
  "stores": [
@@ -3076,65 +3136,65 @@
    "address": "세종 대평로 34 해들마을4단지 상가동",
    "id": "sejong-mart",
    "name": "세종마트 대평점",
-   "note": "08:00~23:00 연중무휴 · 온누리상품권·애플페이 사용 가능 · 12/29 확인 진행중인 행사 없음 · 초특가 세일 12/25~12/27 종료(참고용) · 행사 정보 https://p.ri1.kr/m/mEf",
+   "note": "08:00~23:00 연중무휴 · 온누리상품권·애플페이 사용 가능 · 연말맞이 행사 12/29~12/30 진행중(12/30 확인) · 행사 정보 https://p.ri1.kr/m/mEf",
    "phone": "044-866-3060"
   },
   {
    "address": "세종 한누리대로 2200",
    "id": "home-boram",
    "name": "홈마트 보람점",
-   "note": "카카오 홈페이지 12/29 접속 실패(연결 재설정) · 최신 확인 행사 12/19~12/20 주말세일 종료(참고용 표시)",
+   "note": "카카오 홈페이지 12/30 접속 실패(연결 재설정) · 최신 확인 행사 12/19~12/20 주말세일 종료(참고용 표시)",
    "phone": "044-865-7048"
   },
   {
    "address": "세종 호려울로 65",
    "id": "hanaro-boram",
    "name": "하나로마트 보람점(세종강남농협)",
-   "note": "카카오채널 12/29 확인 새 소식 없음(화수장터 미게시) · 크리스마스 행사 12/24~12/26 종료(참고용) · 09:00~21:00",
+   "note": "카카오채널 12/30 확인 새 소식 없음(화수장터 미게시) · 크리스마스 행사 12/24~12/26 종료(참고용) · 09:00~21:00",
    "phone": ""
   },
   {
    "address": "세종 한누리대로 2236",
    "id": "gs-river",
    "name": "GS더프레시 세종리버파크점",
-   "note": "체인 전단 12/23~12/29 오늘 종료 · 새 전단 미공개(12/29 확인) · 지점별 상이 가능",
+   "note": "체인 전단 12/30~1/5 새 전단 반영 · 지점별 상이 가능",
    "phone": "044-865-2538"
   },
   {
    "address": "세종 금남면 용포로 116",
    "id": "nobrand",
    "name": "노브랜드 세종대평시장점",
-   "note": "체인 전단 12/24~12/30 기준 · 새 전단 미공개(12/29 확인) · 지점별 상이 가능",
+   "note": "체인 전단 12/24~12/30 오늘 종료 · 새 전단 미공개(12/30 확인) · 지점별 상이 가능",
    "phone": ""
   },
   {
    "address": "세종 시청대로 236",
    "id": "everyday",
    "name": "이마트 에브리데이 세종소담점",
-   "note": "체인 전단 12/24~12/30 기준 · 새 전단 미공개(12/29 확인) · 지점별 상이 가능",
+   "note": "체인 전단 12/24~12/30 오늘 종료 · 새 전단 미공개(12/30 확인) · 지점별 상이 가능",
    "phone": ""
   },
   {
    "address": "세종 금송로 687",
    "id": "emart",
    "name": "이마트 세종점",
-   "note": "체인 전단 기준 · 지점별 상이 가능 · 12/24~12/30 창립 33주년 2차 · 12/31~1/3 새 전단 추가",
+   "note": "체인 전단 기준 · 지점별 상이 가능 · 12/24~12/30 오늘 종료 · 12/31~1/3 고래잇페스타 예정",
    "phone": "044-902-1234"
   },
   {
    "address": "세종 절재로 154",
    "id": "homeplus",
    "name": "홈플러스 세종점",
-   "note": "대형마트 임시휴업 중(2026-11-27~) · 12/29 확인 재개일 미정",
+   "note": "대형마트 임시휴업 중(2026-11-27~) · 12/30 확인 재개일 미정",
    "phone": "044-715-8000"
   },
   {
    "address": "세종 종합운동장1로 14",
    "id": "costco",
    "name": "코스트코 세종점",
-   "note": "회원제 · 매장별 재고 상이 · 12/21~1/3·~1/17 행사 진행중 · 일부 행사 종료(참고용)",
+   "note": "회원제 · 매장별 재고 상이 · 12/28~ 새 할인 주간 대표상품 · 1/1 전 지점 휴무",
    "phone": "1899-9900"
   }
  ],
- "updatedAt": "2026-12-29"
+ "updatedAt": "2026-12-30"
 }
